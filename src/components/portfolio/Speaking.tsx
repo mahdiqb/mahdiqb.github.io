@@ -2,6 +2,8 @@ import { ArrowUpRight, Mic, Headphones } from "lucide-react";
 import { talks } from "@/lib/portfolio-data";
 
 export function Speaking() {
+  const lastRowStart = talks.length - (talks.length % 2 === 0 ? 2 : 1);
+
   return (
     <section id="speaking" className="border-b border-slate-800">
       <div className="mx-auto max-w-6xl px-6 py-16">
@@ -28,7 +30,9 @@ export function Speaking() {
               rel="noreferrer"
               className={`group flex flex-col p-6 transition-colors hover:bg-slate-900/40 ${
                 i % 2 === 0 ? "md:border-r md:border-slate-800" : ""
-              } ${i < talks.length - 2 ? "border-b border-slate-800" : ""}`}
+              } ${i < talks.length - 1 ? "border-b border-slate-800" : ""} ${
+                i >= lastRowStart ? "md:border-b-0" : ""
+              }`}
             >
               <div className="flex items-start justify-between gap-4">
                 <span className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-widest text-muted-foreground">

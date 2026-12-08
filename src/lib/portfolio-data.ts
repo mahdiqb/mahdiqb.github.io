@@ -78,6 +78,15 @@ export const publications: Publication[] = [
   },
   {
     kind: "article",
+    title: "BI Is Dead, Long Live BI",
+    outlet: "Towards Data Science",
+    year: "2026",
+    url: "https://towardsdatascience.com/bi-is-dead-long-live-bi/",
+    description:
+      "Why the true bottleneck in analytics was never answering questions faster, and how a business intent layer lets AI agents proactively surface what matters before anyone thinks to ask.",
+  },
+  {
+    kind: "article",
     title: "The Data Team's Survival Guide for the Next Era of Data",
     outlet: "Towards Data Science",
     year: "2026",
@@ -177,6 +186,13 @@ export type Talk = {
 };
 
 export const talks: Talk[] = [
+  {
+    kind: "talk",
+    title: "Graph Analytics for Every Builder: What's New, What's Possible, and What's Next",
+    venue: "Neo4j NODES",
+    year: "2026",
+    url: "https://www.youtube.com/watch?v=_c7mnR3Z0v8",
+  },
   {
     kind: "talk",
     title: "From Haystack to Insights: Three Ways AI is Transforming Product Analytics",
